@@ -33,7 +33,7 @@ export default function Services() {
   return (
     <section
       id="services"
-      className="py-20 sm:py-28 px-6"
+      className="py-20 sm:py-24 px-6"
       style={{ background: "var(--bg-secondary)" }}
     >
       <div className="max-w-4xl mx-auto">
@@ -44,15 +44,12 @@ export default function Services() {
           transition={{ duration: 0.5 }}
           className="mb-14"
         >
-          <p
-            className="text-sm font-medium tracking-wide uppercase mb-3"
-            style={{ color: "var(--accent)" }}
-          >
-            Services
-          </p>
           <h2 className="text-2xl sm:text-3xl font-bold">
-            솔루션 구축부터 교육까지
+            구축, 개발, 컨설팅, 교육을<br className="sm:hidden" /> 자체 수행합니다
           </h2>
+          <p className="mt-3 text-sm" style={{ color: "var(--fg-muted)" }}>
+            외주 없이 단디소프트가 직접 기획부터 운영까지 책임집니다.
+          </p>
         </motion.div>
 
         <div className="space-y-0 border-t" style={{ borderColor: "var(--border)" }}>

@@ -20,7 +20,7 @@ const problems = [
 export default function Problem() {
   return (
     <section
-      className="py-20 sm:py-28 px-6"
+      className="py-16 sm:py-20 px-6"
       style={{ background: "var(--bg-secondary)" }}
     >
       <div className="max-w-4xl mx-auto">
@@ -31,15 +31,12 @@ export default function Problem() {
           transition={{ duration: 0.5 }}
           className="mb-12"
         >
-          <p
-            className="text-sm font-medium tracking-wide uppercase mb-3"
-            style={{ color: "var(--accent)" }}
-          >
-            Why HERA
-          </p>
           <h2 className="text-2xl sm:text-3xl font-bold">
             기업 운영 시스템, 이렇게 바뀝니다
           </h2>
+          <p className="mt-3 text-sm" style={{ color: "var(--fg-muted)" }}>
+            흩어진 시스템을 통합하고, 반복 업무를 자동화합니다.
+          </p>
         </motion.div>
 
         <div className="space-y-6">

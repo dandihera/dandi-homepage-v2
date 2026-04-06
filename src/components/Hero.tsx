@@ -60,25 +60,23 @@ export default function Hero() {
         </motion.div>
 
         <motion.div
-          className="mt-16 grid grid-cols-3 gap-8"
+          className="mt-14"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.5, delay: 0.3 }}
         >
-          {[
-            { value: "v4", label: "현재 개발 버전" },
-            { value: "MSA", label: "마이크로서비스 구조" },
-            { value: "AI Agent", label: "자동화 엔진" },
-          ].map((stat) => (
-            <div key={stat.label}>
-              <div className="text-xl sm:text-2xl font-bold" style={{ color: "var(--accent)" }}>
-                {stat.value}
-              </div>
-              <div className="text-xs mt-1" style={{ color: "var(--fg-subtle)" }}>
-                {stat.label}
-              </div>
-            </div>
-          ))}
+          <p className="text-xs mb-3" style={{ color: "var(--fg-subtle)" }}>포함 모듈</p>
+          <div className="flex flex-wrap gap-2">
+            {["통합 게시판", "권한·조직 관리", "AI 업무 에이전트", "워크플로 엔진", "커뮤니티", "API 연동"].map((tag) => (
+              <span
+                key={tag}
+                className="text-xs px-3 py-1.5 rounded-full border"
+                style={{ borderColor: "var(--border)", color: "var(--fg-muted)" }}
+              >
+                {tag}
+              </span>
+            ))}
+          </div>
         </motion.div>
       </div>
     </section>

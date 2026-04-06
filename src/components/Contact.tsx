@@ -6,7 +6,7 @@ export default function Contact() {
   return (
     <section
       id="contact"
-      className="py-20 sm:py-28 px-6"
+      className="py-20 sm:py-32 px-6"
       style={{ background: "var(--bg-secondary)" }}
     >
       <div className="max-w-2xl mx-auto">
@@ -16,18 +16,12 @@ export default function Contact() {
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
         >
-          <p
-            className="text-sm font-medium tracking-wide uppercase mb-3"
-            style={{ color: "var(--accent)" }}
-          >
-            Contact
-          </p>
           <h2 className="text-2xl sm:text-3xl font-bold mb-3">
             프로젝트 상담
           </h2>
           <p className="text-sm leading-relaxed mb-10" style={{ color: "var(--fg-muted)" }}>
             HERA 도입, AI 에이전트 개발, 데이터 컨설팅 등 어떤 프로젝트든 편하게
-            문의해 주세요. 상담은 무료이며 24시간 이내에 답변 드립니다.
+            문의해 주세요. 상담은 무료이며 영업일 기준 1일 이내에 답변 드립니다.
           </p>
         </motion.div>
 
@@ -85,18 +79,6 @@ export default function Contact() {
           </a>
         </motion.div>
 
-        <motion.div
-          className="mt-8 flex items-center gap-6 text-xs"
-          style={{ color: "var(--fg-subtle)" }}
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.4, delay: 0.2 }}
-        >
-          <span>무료 상담</span>
-          <span>24시간 내 응답</span>
-          <span>맞춤 솔루션 제안</span>
-        </motion.div>
       </div>
     </section>
   );
