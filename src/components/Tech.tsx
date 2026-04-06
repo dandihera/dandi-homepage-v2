@@ -5,20 +5,20 @@ import { motion } from "framer-motion";
 const layers = [
   {
     label: "AI 레이어",
-    desc: "업무 자동화와 지식 검색을 담당하는 최상위 계층",
-    stack: ["LLM / AI Agent", "Prompt Engineering", "RAG · Vector DB", "MCP Protocol"],
+    desc: "멀티 에이전트 오케스트레이션과 사내 지식 검색을 담당하는 v4 핵심 계층",
+    stack: ["LLM 멀티 에이전트", "RAG Pipeline", "Vector DB 검색", "MCP Protocol", "Prompt Engineering"],
     accent: true,
   },
   {
     label: "애플리케이션",
-    desc: "HERA 모듈을 구성하는 백엔드와 프론트엔드 기술 스택",
-    stack: ["Java 25 · Spring Boot 3", "MSA · Event-Driven", "React · Next.js 14", "TypeScript · Tailwind CSS", "PostgreSQL · Redis"],
+    desc: "도메인별 독립 배포가 가능한 MSA 기반 백엔드와 SSR/SSG 프론트엔드",
+    stack: ["Java 25 · Spring Boot 3", "Event-Driven MSA", "REST · GraphQL API", "React · Next.js 14", "TypeScript · Tailwind", "PostgreSQL · Redis"],
     accent: false,
   },
   {
     label: "인프라",
-    desc: "확장성과 운영 안정성을 보장하는 배포 및 자동화 기반",
-    stack: ["Docker · Kubernetes", "CI/CD · GitHub Actions", "AWS · GCP"],
+    desc: "멀티테넌트 격리와 자동화된 배포 파이프라인으로 운영 안정성 확보",
+    stack: ["Docker · Kubernetes", "CI/CD · GitHub Actions", "멀티테넌트 보안", "AWS · GCP"],
     accent: false,
   },
 ];
